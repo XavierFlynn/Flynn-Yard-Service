@@ -1,0 +1,6 @@
+Drop your past-work photo files directly into this folder, then add a
+matching line for each one in js/gallery-images.js (or use
+admin/gallery-helper.html to generate those lines for you).
+
+This text file is just a placeholder so the empty folder shows up —
+safe to delete once you've added real photos.
